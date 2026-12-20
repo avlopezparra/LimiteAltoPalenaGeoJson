@@ -1,0 +1,23 @@
+[
+ {
+  "nombre": "Límite reclamado por Chile",
+  "grupo": "Alto Palena",
+  "km": 68.4,
+  "categoria": "trazados",
+  "archivo": "limite_reclamado_por_chile"
+ },
+ {
+  "nombre": "Límite reclamado por Argentina",
+  "grupo": "Alto Palena",
+  "km": 52.0,
+  "categoria": "trazados",
+  "archivo": "limite_reclamado_por_argentina"
+ },
+ {
+  "nombre": "Límite nuevo definido en 1965 por Isabel II del Reino Unido",
+  "grupo": "Alto Palena",
+  "km": 22.3,
+  "categoria": "limites",
+  "archivo": "limite_nuevo_definido_en_1965_por_isabel_ii_del_reino_unido"
+ }
+]
